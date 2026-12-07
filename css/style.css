@@ -477,7 +477,7 @@ main {
     margin-top: 5px;
 }
 
-/* ------------------------------- Ervaringpagina ------------------------------- */
+/* ------------------------------- Ervaring- & opleidingpagina ------------------------------- */
 .ervaringpagina {
     max-width: var(--max-breedte);
     margin: 0 auto;
@@ -679,4 +679,68 @@ main {
     border-color: var(--oker);
     color: var(--oker);
     transform: translateY(-2px);
+}
+
+/* Tweede donkere blok op opleiding.html: tekst links, sfeerfoto Campus Geel rechts */
+.campus-blok {
+    background-color: var(--donkerblauwMax);
+    border: 1px solid var(--mediumblauw);
+    border-radius: var(--radius);
+    padding: 35px 40px;
+    margin-top: 45px;
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.campus-tekst {
+    flex: 1.2;
+}
+
+.campus-tekst h2 {
+    margin: 0 0 18px 0;
+    font-size: 1.5rem;
+    color: var(--lichtblauwMin);
+    border-bottom: 2px solid var(--oker);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.campus-tekst p {
+    margin: 0 0 16px 0;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.campus-foto {
+    margin: 0;
+    flex: 1;
+    max-width: 520px;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 2px solid var(--oker);
+    background-color: var(--donkerblauwMin);
+}
+
+.campus-foto img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.campus-foto figcaption {
+    padding: 10px 15px;
+    font-size: 0.85rem;
+    color: var(--lichtblauwMin);
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .campus-blok {
+        flex-direction: column;
+    }
+
+    .campus-foto {
+        max-width: 100%;
+    }
 }
