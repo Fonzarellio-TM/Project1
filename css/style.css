@@ -1,0 +1,183 @@
+:root {
+    /* Kleuren */
+    --donkerblauwMax: #081e35;
+    --donkerblauwMin: #0d335b;
+    --mediumblauw: #175da7;
+    --lichtblauwMax: #0ca0ff;
+    --lichtblauwMin: #0cc5ef;
+    --wittekst: #e6e3e3;
+    --oker: #B58900;
+
+    /* Typografie */
+    --font-primair: 'Montserrat', sans-serif;
+
+    /* Layout & Stijl */
+    --max-breedte: 1200px;
+    --radius: 8px;
+    --transitie: 0.25s ease;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-primair);
+    background-color: var(--donkerblauwMin);
+    color: var(--wittekst);
+}
+
+main {
+    flex: 1;
+}
+
+/* Header indeling: tekst links, navigatie */
+.header-website {
+    background: linear-gradient(to bottom, var(--donkerblauwMax), var(--donkerblauwMin));
+    color: var(--wittekst);
+    padding: 16px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 1px solid var(--mediumblauw);
+}
+
+.header-tekst h1 {
+    margin: 0 0 3px 0;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.header-tekst p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--lichtblauwMin);
+}
+
+/* Rechtergedeelte: navigatie en logo op één lijn */
+.header-rechts {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* Navigatiebalk indeling */
+.navigatiebalk ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* Standaard stijl van de menulinks */
+.navigatiebalk a {
+    color: var(--wittekst);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding-bottom: 4px;
+    transition: var(--transitie);
+}
+
+/* Hover-effect */
+.navigatiebalk a:hover {
+    color: var(--oker);
+}
+
+/* Actieve pagina onderlijnd met oker */
+.navigatiebalk a.actief {
+    color: var(--oker);
+    text-decoration: underline;
+    text-decoration-color: var(--oker);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
+/* ------------------------------- Footer ------------------------------- */
+.footer-website {
+    background: linear-gradient(to top, var(--donkerblauwMax), var(--donkerblauwMin));
+    color: var(--wittekst);
+    padding: 20px 0 12px;
+    border-top: 1px solid var(--mediumblauw);
+}
+
+.footer-inhoud {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 0 5% 16px;
+}
+
+/* Linkerkolom: logo en kernzin */
+.footer-merk img {
+    height: 60px;
+    width: auto;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.footer-merk p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--lichtblauwMin);
+}
+
+/* Groep aan de rechterzijde: Navigatie en Online profielen naast elkaar */
+.footer-rechts {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 100px;
+}
+
+/* Navigatie- en profielkolommen */
+.footer-kolom h3 {
+    margin: 0 0 8px 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--wittekst);
+    border-bottom: 2px solid var(--oker);
+    display: inline-block;
+    padding-bottom: 3px;
+}
+
+/* Links horizontaal naast elkaar in plaats van onder elkaar */
+.footer-kolom ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.footer-kolom a {
+    color: var(--wittekst);
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: var(--transitie);
+}
+
+.footer-kolom a:hover {
+    color: var(--oker);
+}
+
+/* Onderste balk met copyright */
+.footer-onderkant {
+    border-top: 1px solid var(--mediumblauw);
+    padding: 12px 5% 0;
+    text-align: center;
+}
+
+.footer-onderkant p {
+    margin: 0;
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
