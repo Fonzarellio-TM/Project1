@@ -401,10 +401,6 @@ main {
     transition: var(--transitie);
 }
 
-.linkedin-preview img:hover {
-    transform: scale(1.02);
-}
-
 /* Rechter actieblok: 2/3 breedte in lichter blauw (--mediumblauw) */
 .contact-formulier-blok {
     flex: 2;
