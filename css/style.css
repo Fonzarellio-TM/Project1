@@ -1,3 +1,4 @@
+/* ------------------------------- Variabelen ------------------------------- */
 :root {
     /* Kleuren */
     --donkerblauwMax: #081e35;
@@ -12,11 +13,12 @@
     --font-primair: 'Montserrat', sans-serif;
 
     /* Layout & Stijl */
-    --max-breedte: 1200px;
+    --max-breedte: 1800px;
     --radius: 8px;
     --transitie: 0.25s ease;
 }
 
+/* ------------------------------- Basis & Body ------------------------------- */
 body {
     margin: 0;
     min-height: 100vh;
@@ -27,15 +29,11 @@ body {
     color: var(--wittekst);
 }
 
-main {
-    flex: 1;
-}
-
-/* Header indeling: tekst links, navigatie */
+/* ------------------------------- Header ------------------------------- */
 .header-website {
     background: linear-gradient(to bottom, var(--donkerblauwMax), var(--donkerblauwMin));
     color: var(--wittekst);
-    padding: 16px 5%;
+    padding: 20px 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -45,14 +43,15 @@ main {
 }
 
 .header-tekst h1 {
-    margin: 0 0 3px 0;
-    font-size: 1.35rem;
+    margin: 0 0 6px 0;
+    padding-bottom: 5px;
+    font-size: 1.8rem;
     font-weight: 700;
 }
 
 .header-tekst p {
     margin: 0;
-    font-size: 0.85rem;
+    font-size: 1,2rem;
     color: var(--lichtblauwMin);
 }
 
@@ -64,14 +63,14 @@ main {
     gap: 30px;
 }
 
-/* Navigatiebalk indeling */
+/* ------------------------------- Navigatiebalk ------------------------------- */
 .navigatiebalk ul {
     list-style: none;
     margin: 0;
     padding: 0;
     display: flex;
     flex-wrap: wrap;
-    gap: 25px;
+    gap: 28px;
 }
 
 /* Standaard stijl van de menulinks */
@@ -79,7 +78,7 @@ main {
     color: var(--wittekst);
     text-decoration: none;
     font-weight: 500;
-    font-size: 0.95rem;
+    font-size: 1.4rem;
     padding-bottom: 4px;
     transition: var(--transitie);
 }
@@ -98,11 +97,181 @@ main {
     text-underline-offset: 6px;
 }
 
+/* ------------------------------- Main Content ------------------------------- */
+main {
+    flex: 1;
+}
+
+.startpagina {
+    max-width: var(--max-breedte);
+    margin: 0 auto;
+    padding: 85px 5% 60px;
+}
+
+/* Kennismakingsblok bovenaan */
+.intro-blok {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    margin-bottom: 120px; 
+}
+
+/* Ronde foto zonder witte rand eromheen */
+.intro-foto {
+    width: 550px;
+    height: 550px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    border: 5px solid var(--oker);
+    overflow: hidden;
+}
+
+.intro-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 35% 35%;
+    transform: scale(1.22);
+    display: block;
+}
+
+/* Tekstblok rechts van de foto in een iets lichtere kleur (--mediumblauw) */
+.intro-tekst {
+    flex: 1;
+    background-color: var(--mediumblauw);
+    border: 1px solid var(--lichtblauwMax);
+    border-radius: var(--radius);
+    padding: 35px 40px;
+}
+
+.intro-tekst h2 {
+    margin: 0 0 18px 0;
+    font-size: 1.7rem;
+    color: var(--wittekst);
+    border-bottom: 2px solid var(--oker);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.intro-tekst p {
+    margin: 0 0 16px 0;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+/* Inline links in de introtekst */
+.tekst-link {
+    color: var(--wittekst);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: var(--oker);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+    transition: var(--transitie);
+}
+
+/* Beide actieknoppen: standaard lichtblauw, bij hover oker */
+.intro-knoppen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 24px;
+}
+
+.knop-actie {
+    text-decoration: none;
+    padding: 11px 24px;
+    border-radius: var(--radius);
+    font-weight: 600;
+    font-size: 0.95rem;
+    background-color: var(--lichtblauwMin);
+    color: var(--donkerblauwMax);
+    transition: var(--transitie);
+}
+
+.knop-actie:hover {
+    background-color: var(--oker);
+    color: var(--donkerblauwMax);
+}
+
+/* Twee overzichtskaarten onderaan naast elkaar */
+.overzicht-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.info-kaart {
+    flex: 1;
+    min-width: 300px;
+    background-color: var(--donkerblauwMax);
+    border: 1px solid var(--mediumblauw);
+    border-radius: var(--radius);
+    padding: 30px 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.info-kaart h3 {
+    margin: 0 0 15px 0;
+    font-size: 1.25rem;
+    color: var(--lichtblauwMin);
+    border-bottom: 2px solid var(--oker);
+    display: inline-block;
+    align-self: flex-start;
+    padding-bottom: 4px;
+}
+
+.info-kaart p {
+    margin: 0 0 15px 0;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.kaart-links {
+    margin-top: auto;
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.kaart-link {
+    color: var(--lichtblauwMin);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: var(--transitie);
+}
+
+.kaart-link:hover {
+    color: var(--oker);
+}
+
+/* Mobiele weergave */
+@media (max-width: 900px) {
+    .intro-blok {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .intro-foto {
+        width: 280px;
+        height: 280px;
+    }
+
+    .intro-knoppen {
+        justify-content: center;
+    }
+}
+
 /* ------------------------------- Footer ------------------------------- */
 .footer-website {
     background: linear-gradient(to top, var(--donkerblauwMax), var(--donkerblauwMin));
     color: var(--wittekst);
-    padding: 20px 0 12px;
+    padding: 24px 0 14px;
     border-top: 1px solid var(--mediumblauw);
 }
 
@@ -112,20 +281,20 @@ main {
     align-items: center;
     flex-wrap: wrap;
     gap: 30px;
-    padding: 0 5% 16px;
+    padding: 0 5% 18px;
 }
 
 /* Linkerkolom: logo en kernzin */
 .footer-merk img {
-    height: 60px;
+    height: 65px;
     width: auto;
     display: block;
-    margin-bottom: 6px;
+    margin-bottom: 8px;
 }
 
 .footer-merk p {
     margin: 0;
-    font-size: 0.85rem;
+    font-size: 0.9rem;
     color: var(--lichtblauwMin);
 }
 
@@ -139,8 +308,8 @@ main {
 
 /* Navigatie- en profielkolommen */
 .footer-kolom h2 {
-    margin: 0 0 8px 0;
-    font-size: 0.95rem;
+    margin: 0 0 10px 0;
+    font-size: 1rem;
     font-weight: 600;
     color: var(--wittekst);
     border-bottom: 2px solid var(--oker);
@@ -155,13 +324,13 @@ main {
     padding: 0;
     display: flex;
     flex-wrap: wrap;
-    gap: 18px;
+    gap: 20px;
 }
 
 .footer-kolom a {
     color: var(--wittekst);
     text-decoration: none;
-    font-size: 0.85rem;
+    font-size: 0.9rem;
     transition: var(--transitie);
 }
 
@@ -172,12 +341,12 @@ main {
 /* Onderste balk met copyright */
 .footer-onderkant {
     border-top: 1px solid var(--mediumblauw);
-    padding: 12px 5% 0;
+    padding: 14px 5% 0;
     text-align: center;
 }
 
 .footer-onderkant p {
     margin: 0;
-    font-size: 0.8rem;
-    opacity: 0.8;
+    font-size: 0.85rem;
+    opacity: 0.85;
 }
