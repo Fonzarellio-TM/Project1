@@ -54,16 +54,91 @@
     </div>
 </header>
 
-<main>
 
+<main class="contactpagina">
+    <!-- Bovenste donkere introblok over de volledige breedte -->
+    <section class="contact-intro-blok">
+        <h2>Contacteer mij</h2>
+        <p>
+            Ik sta altijd open voor een goed gesprek over interessante IT-uitdagingen, softwareontwikkeling, 
+            systeem- en netwerkbeheer of data-analyse. Met een brede interesse in zowel de onderliggende 
+            infrastructuur als slimme code en datagedreven inzichten, denk ik graag mee over hoe technologie 
+            processen echt vooruit kan helpen.
+        </p>
+        <p>
+            Heb je een concreet project in gedachten, loop je tegen een technisch vraagstuk aan of zoek je iemand 
+            met een analytische blik om mee te sparren? Ook als je gewoon vrijblijvend wilt kennismaken of van gedachten 
+            wilt wisselen over het vakgebied, hoor ik graag van je.
+        </p>
+        <p>
+            Laat gerust een bericht achter via het contactformulier of leg direct contact via LinkedIn.
+        </p>
+    </section>
+
+    <!-- Onderste rij: Via LinkedIn (1/3) en Via het formulier (2/3) naast elkaar -->
+    <div class="contact-acties">
+        <section class="contact-linkedin-blok">
+            <h2>Via LinkedIn</h2>
+            <p>
+                Je kunt mij ook altijd een bericht sturen of een connectieverzoek doen via LinkedIn. Via de 
+                onderstaande knop kom je op mijn profiel in LinkedIn terecht.
+            </p>
+
+            <figure class="linkedin-preview">
+                <a href="https://www.linkedin.com/in/philippe-fonteyn-124026189" target="_blank" rel="noopener">
+                    <img src="img/linkedin-philippe.png" alt="Voorbeeld van het LinkedIn-profiel van Philippe Fonteyn">
+                </a>
+            </figure>
+
+            <figure class="contact-knop-blok">
+                <a href="https://www.linkedin.com/in/philippe-fonteyn-124026189" target="_blank" rel="noopener" class="knop-actie knop-linkedin">
+                    <img src="img/linkedin-trans.png" alt="LinkedIn profiel van Philippe Fonteyn">
+                </a>
+            </figure>
+        </section>
+
+        <section class="contact-formulier-blok">
+            <h2>Via het formulier</h2>
+            <form action="https://tm-statweb.be" method="POST" class="contact-formulier">
+                <div class="form-groep">
+                    <label for="naam">Naam *</label>
+                    <input type="text" id="naam" name="naam" placeholder="Jouw voor- en achternaam" required>
+                </div>
+
+                <div class="form-groep">
+                    <label for="email">E-mailadres *</label>
+                    <input type="email" id="email" name="email" placeholder="naam@voorbeeld.be" required>
+                </div>
+
+                <div class="form-groep">
+                    <label for="onderwerp">Onderwerp *</label>
+                    <select id="onderwerp" name="onderwerp" required>
+                        <option value="" disabled selected>-- Kies een onderwerp --</option>
+                        <option value="Kennismaking / Vacature">Kennismaking / Vacature</option>
+                        <option value="Vraag over portfolio of projecten">Vraag over portfolio of projecten</option>
+                        <option value="Samenwerking">Samenwerking</option>
+                        <option value="Andere vraag">Andere vraag</option>
+                    </select>
+                </div>
+
+                <div class="form-groep">
+                    <label for="bericht">Bericht *</label>
+                    <textarea id="bericht" name="bericht" rows="6" placeholder="Typ hier jouw vraag of bericht..." required></textarea>
+                </div>
+
+                <button type="submit" class="knop-actie knop-verzend">Bericht versturen</button>
+            </form>
+        </section>
+    </div>
 </main>
+
 
 <footer class="footer-website">
     <div class="footer-inhoud">
-        <div class="footer-merk">
+        <figure class="footer-merk">
             <img src="img/logo-pf-light.jpg" alt="Logo Philippe Fonteyn">
             <p>Student Programmeren Werktraject aan Thomas More</p>
-        </div>
+        </figure>
 
         <div class="footer-rechts">
             <div class="footer-kolom">
