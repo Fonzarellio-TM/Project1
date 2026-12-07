@@ -105,15 +105,15 @@ main {
 .startpagina {
     max-width: var(--max-breedte);
     margin: 0 auto;
-    padding: 85px 5% 60px;
+    padding: 65px 5% 40px;
 }
 
 /* Kennismakingsblok bovenaan */
 .intro-blok {
     display: flex;
     align-items: center;
-    gap: 100px;
-    margin-bottom: 120px; 
+    gap: 80px;
+    margin-bottom: 80px; 
 }
 
 /* Ronde foto zonder witte rand eromheen */
