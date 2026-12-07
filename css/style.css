@@ -476,3 +476,207 @@ main {
     font-family: var(--font-primair);
     margin-top: 5px;
 }
+
+/* ------------------------------- Ervaringpagina ------------------------------- */
+.ervaringpagina {
+    max-width: var(--max-breedte);
+    margin: 0 auto;
+    padding: 85px 5% 60px;
+}
+
+/* Groot donker blok rondom introductie én de 4 werkervaringen */
+.ervaring-hoofdblok {
+    background-color: var(--donkerblauwMax);
+    border: 1px solid var(--mediumblauw);
+    border-radius: var(--radius);
+    padding: 35px 40px 40px;
+    margin-bottom: 45px;
+}
+
+.ervaring-hoofdblok h2 {
+    margin: 0 0 18px 0;
+    font-size: 1.5rem;
+    color: var(--lichtblauwMin);
+    border-bottom: 2px solid var(--oker);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.intro-tekst-ervaring {
+    margin: 0 0 35px 0;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.ervaring-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 35px;
+}
+
+.ervaring-kaart {
+    background-color: var(--mediumblauw);
+    border: 1px solid var(--lichtblauwMax);
+    border-radius: var(--radius);
+    padding: 30px 35px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 28px;
+}
+
+.kaart-links {
+    justify-content: flex-end;
+    text-align: right;
+}
+
+.kaart-links .ervaring-tekst {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.kaart-rechts {
+    justify-content: flex-start;
+    text-align: left;
+}
+
+.kaart-rechts .ervaring-tekst {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.ervaring-tekst {
+    flex: 1;
+}
+
+.ervaring-tekst h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.35rem;
+    color: var(--wittekst);
+    border-bottom: 2px solid var(--oker);
+    padding-bottom: 4px;
+}
+
+.ervaring-tekst .bedrijf {
+    margin: 0 0 8px 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--wittekst);
+}
+
+.ervaring-tekst .subnoot {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 400;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+.ervaring-tekst .periode {
+    margin: 0 0 12px 0;
+    font-size: 0.95rem;
+    color: var(--wittekst);
+    opacity: 0.85;
+    font-weight: 500;
+}
+
+.bedrijf-link {
+    color: var(--wittekst);
+    font-size: 0.9rem;
+    text-decoration: underline;
+    text-decoration-color: var(--oker);
+    text-underline-offset: 4px;
+    transition: var(--transitie);
+}
+
+.bedrijf-link:hover {
+    color: var(--oker);
+}
+
+.ervaring-logo {
+    margin: 0;
+    width: 110px;
+    height: 110px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ervaring-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+@media (max-width: 950px) {
+    .ervaring-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .kaart-links {
+        flex-direction: row-reverse;
+        justify-content: flex-end;
+        text-align: left;
+    }
+
+    .kaart-links .ervaring-tekst {
+        align-items: flex-start;
+    }
+}
+
+/* Onderste donkere blok: Merkervaring */
+.merkervaring-blok {
+    background-color: var(--donkerblauwMax);
+    border: 1px solid var(--mediumblauw);
+    border-radius: var(--radius);
+    padding: 35px 40px;
+    margin-top: 45px;
+}
+
+.merkervaring-blok h2 {
+    margin: 0 0 18px 0;
+    font-size: 1.5rem;
+    color: var(--lichtblauwMin);
+    border-bottom: 2px solid var(--oker);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.merkervaring-blok p {
+    margin: 0 0 24px 0;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* Lijst met merk-badges gecentreerd */
+.merken-lijst {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+}
+
+.merken-lijst li {
+    background-color: var(--donkerblauwMin);
+    border: 1px solid var(--lichtblauwMax);
+    color: var(--wittekst);
+    padding: 10px 20px;
+    border-radius: var(--radius);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: var(--transitie);
+}
+
+.merken-lijst li:hover {
+    border-color: var(--oker);
+    color: var(--oker);
+    transform: translateY(-2px);
+}
