@@ -869,3 +869,191 @@ main {
         max-width: 500px;
     }
 }
+
+/* ------------------------------- Skillspagina ------------------------------- */
+.skillspagina {
+    width: 100%;
+    max-width: var(--max-breedte);
+    min-width: 0;
+    margin: 0 auto;
+    padding: 55px 5% 50px;
+    box-sizing: border-box;
+}
+
+.skills-intro,
+.skills-blok {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    background-color: var(--donkerblauwMax);
+    border: 1px solid var(--mediumblauw);
+    border-radius: var(--radius);
+    padding: 35px 40px;
+    margin-bottom: 40px;
+    box-sizing: border-box;
+}
+
+.skills-intro h2 {
+    margin: 0 0 18px 0;
+    font-size: 1.6rem;
+    color: var(--lichtblauwMin);
+    border-bottom: 2px solid var(--oker);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.skills-intro p,
+.skills-uitleg {
+    margin: 0 0 22px 0;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.skills-intro p {
+    margin-bottom: 0;
+}
+
+.skills-blok h3 {
+    margin: 0 0 14px 0;
+    font-size: 1.4rem;
+    color: var(--wittekst);
+    border-bottom: 2px solid var(--oker);
+    display: inline-block;
+    padding-bottom: 4px;
+}
+
+/* Zorgt voor horizontale scrollbalk direct onder de tabel zodra het scherm te smal is */
+.tabel-wrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    border-radius: var(--radius);
+    border: 1px solid var(--mediumblauw);
+    -webkit-overflow-scrolling: touch;
+}
+
+.tabel-wrapper::-webkit-scrollbar {
+    height: 12px;
+}
+
+.tabel-wrapper::-webkit-scrollbar-track {
+    background-color: #081e35;
+    border-top: 1px solid var(--mediumblauw);
+}
+
+.tabel-wrapper::-webkit-scrollbar-thumb {
+    background-color: #22b8cf;
+    border-radius: 6px;
+    border: 2px solid #081e35;
+}
+
+.tabel-wrapper::-webkit-scrollbar-thumb:hover {
+    background-color: var(--oker);
+}
+
+/* Gebruik van ID (#hardskills-tabel) + klasse (.skills-tabel) voor de opdracht */
+#hardskills-tabel.skills-tabel {
+    width: 100%;
+    min-width: 720px;
+    border-collapse: collapse;
+    background-color: var(--donkerblauwMin);
+    text-align: left;
+}
+
+.skills-tabel caption {
+    caption-side: bottom;
+    padding: 12px 15px;
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--lichtblauwMin);
+    background-color: var(--donkerblauwMax);
+    text-align: left;
+}
+
+.skills-tabel th,
+.skills-tabel td {
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--mediumblauw);
+    font-size: 0.95rem;
+}
+
+.skills-tabel thead th {
+    background-color: var(--mediumblauw);
+    color: var(--wittekst);
+    font-weight: 700;
+    border-bottom: 2px solid var(--oker);
+}
+
+.skills-tabel tbody tr:nth-child(even) {
+    background-color: rgba(8, 30, 53, 0.45);
+}
+
+.skills-tabel tbody tr:hover {
+    background-color: rgba(23, 93, 167, 0.45);
+}
+
+/* Okergele sterrenbeoordeling */
+.sterren {
+    color: var(--oker);
+    font-size: 1.15rem;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+/* Softskills 2x2 kaarten */
+.softskills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.softskill-kaart {
+    background-color: var(--mediumblauw);
+    border: 1px solid var(--lichtblauwMax);
+    border-radius: var(--radius);
+    padding: 25px 30px;
+}
+
+.softskill-kop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--oker);
+}
+
+.softskill-kop h4 {
+    margin: 0;
+    font-size: 1.15rem;
+    color: var(--wittekst);
+}
+
+.softskill-kaart ul {
+    margin: 0;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.softskill-kaart li::marker {
+    color: var(--oker);
+}
+
+@media (max-width: 900px) {
+    .softskills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-intro,
+    .skills-blok {
+        padding: 22px 18px;
+    }
+}
