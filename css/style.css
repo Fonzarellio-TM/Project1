@@ -97,7 +97,7 @@ body {
     text-underline-offset: 6px;
 }
 
-/* ------------------------------- Main Content ------------------------------- */
+/* ------------------------------- Welkompagina (index) ------------------------------- */
 main {
     flex: 1;
 }
@@ -119,8 +119,8 @@ main {
 /* Ronde foto zonder witte rand eromheen */
 .intro-foto {
     margin: 0;
-    width: 550px;
-    height: 550px;
+    width: 500px;
+    height: 500px;
     flex-shrink: 0;
     border-radius: 50%;
     border: 5px solid var(--oker);
@@ -148,7 +148,7 @@ main {
 .intro-tekst h2 {
     margin: 0 0 18px 0;
     font-size: 1.7rem;
-    color: var(--wittekst);
+    color: var(--lichtblauwMin);
     border-bottom: 2px solid var(--oker);
     display: inline-block;
     padding-bottom: 5px;
@@ -334,7 +334,7 @@ main {
 .contactpagina {
     max-width: var(--max-breedte);
     margin: 0 auto;
-    padding: 85px 5% 60px;
+    padding: 65px 5% 60px;
 }
 
 /* Bovenste donkere introblok */
@@ -481,7 +481,7 @@ main {
 .ervaringpagina {
     max-width: var(--max-breedte);
     margin: 0 auto;
-    padding: 85px 5% 60px;
+    padding: 65px 5% 60px;
 }
 
 /* Groot donker blok rondom introductie én de 4 werkervaringen */
