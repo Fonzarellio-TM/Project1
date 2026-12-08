@@ -4,27 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO & Metadata -->
     <title>Philippe Fonteyn | CV</title>
     <meta name="description" content="Portfolio van Philippe Fonteyn uit Herentals. Projecten en vaardigheden in systeem- en netwerkbeheer, programmeren en data-analyse.">
     <meta name="keywords" content="Philippe Fonteyn, systeembeheer, netwerkbeheer, programmeren, data-analyse, IT portfolio, Windows Server, SQL, Herentals, Kempen">
     <meta name="author" content="Philippe Fonteyn">
     <meta name="apple-mobile-web-app-title" content="Philippe Fonteyn">
-
-    <!-- Google Fonts Montserrat -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-    <!-- Favicon & App-iconen (in de map img/) -->
     <link rel="icon" type="image/png" href="img/favicon96x96.png" sizes="96x96">
     <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
     <link rel="shortcut icon" href="img/favicon.ico">
     <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
     <link rel="manifest" href="img/site.webmanifest">
-
-    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -34,7 +26,6 @@
         <h1>Philippe Fonteyn</h1>
         <p>Systeem &amp; Netwerk | Code | Analyse</p>
     </div>
-
     <div class="header-rechts">
         <nav class="navigatiebalk">
             <ul>
@@ -47,12 +38,10 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
-        
     </div>
 </header>
 
 <main class="cvpagina">
-    <!-- Bovenste introblok met downloadknop -->
     <section class="cv-intro">
         <h2>Curriculum Vitae</h2>
         <p>
@@ -60,12 +49,9 @@
             Voor een uitgebreide toelichting per onderdeel verwijs ik je graag door naar mijn pagina's over 
             <strong>ervaring</strong>, <strong>opleiding</strong> en <strong>competenties</strong>.
         </p>
-
-        <!-- Downloadknop met PDF-icoon en een verplicht ID voor de opdracht -->
         <div class="cv-actie">
             <a id="cv_download_knop" href="docs/cv.pdf" target="_blank" rel="noopener">
-                <!-- Strak ingebouwd PDF-icoon (SVG, dus altijd haarscherp zonder extra bestand) -->
-                <svg xmlns="http://w3.org" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                     <polyline points="14 2 14 8 20 8"></polyline>
                     <line x1="12" y1="18" x2="12" y2="12"></line>
@@ -75,22 +61,43 @@
             </a>
         </div>
     </section>
-
-    <!-- Sectie met de 2 CV-pagina's naast elkaar (inclusief ID) -->
     <section id="cv_weergave" class="cv-blok">
-        <h3>Voorvertoning CV (2 pagina's)</h3>
+        <h3>Voorvertoning CV (klik op een pagina om groot te bekijken)</h3>
         <div class="cv-grid">
             <figure class="cv-pagina-kaart">
-                <img src="img/cv_pagina_1.png" alt="Curriculum Vitae pagina 1 - Profiel en werkervaring">
+                <a href="#zoom_cv_1" class="cv-zone" title="Klik om pagina 1 groot te bekijken">
+                    <img src="img/p1_cv.png" alt="Curriculum Vitae pagina 1 - Profiel en werkervaring">
+                    <span>🔍 Vergroot pagina 1</span>
+                </a>
                 <figcaption>Pagina 1 – Profiel &amp; Werkervaring</figcaption>
             </figure>
-
             <figure class="cv-pagina-kaart">
-                <img src="img/cv_pagina_2.png" alt="Curriculum Vitae pagina 2 - Opleidingen en vaardigheden">
+                <a href="#zoom_cv_2" class="cv-zone" title="Klik om pagina 2 groot te bekijken">
+                    <img src="img/p2_cv.png" alt="Curriculum Vitae pagina 2 - Opleidingen en vaardigheden">
+                    <span>🔍 Vergroot pagina 2</span>
+                </a>
                 <figcaption>Pagina 2 – Opleidingen &amp; Vaardigheden</figcaption>
             </figure>
         </div>
     </section>
+    <div id="zoom_cv_1" class="cv-lightbox">
+        <a href="#cv_weergave" class="cv-lightbox-achtergrond" aria-label="Sluiten"></a>
+        <div class="cv-lightbox-inhoud">
+            <a href="#cv_weergave" class="cv-lightbox-sluit">✕ Sluiten</a>
+            <div class="cv-lightbox-scroll">
+                <img src="img/p1_cv.png" alt="Grote weergave Curriculum Vitae pagina 1">
+            </div>
+        </div>
+    </div>
+    <div id="zoom_cv_2" class="cv-lightbox">
+        <a href="#cv_weergave" class="cv-lightbox-achtergrond" aria-label="Sluiten"></a>
+        <div class="cv-lightbox-inhoud">
+            <a href="#cv_weergave" class="cv-lightbox-sluit">✕ Sluiten</a>
+            <div class="cv-lightbox-scroll">
+                <img src="img/p2_cv.png" alt="Grote weergave Curriculum Vitae pagina 2">
+            </div>
+        </div>
+    </div>
 </main>
 
 <footer class="footer-website">
@@ -99,7 +106,6 @@
             <img src="img/logo_pftxt_light.jpg" alt="Logo Philippe Fonteyn">
             <p>Student Programmeren Werktraject aan Thomas More</p>
         </figure>
-
         <div class="footer-rechts">
             <div class="footer-kolom">
                 <h2>Navigatie</h2>
@@ -113,7 +119,6 @@
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </div>
-
             <div class="footer-kolom">
                 <h2>Online profielen</h2>
                 <ul>
@@ -123,13 +128,10 @@
             </div>
         </div>
     </div>
-
     <div class="footer-onderkant">
         <p>&copy; 2026 Philippe Fonteyn. Alle rechten voorbehouden.</p>
     </div>
 </footer>
 </body>
-
-
 
 </html>

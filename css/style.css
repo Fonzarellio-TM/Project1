@@ -1,6 +1,5 @@
 /* ------------------------------- Variabelen ------------------------------- */
 :root {
-    /* Kleuren */
     --donkerblauwMax: #081e35;
     --donkerblauwMin: #0d335b;
     --mediumblauw: #175da7;
@@ -9,17 +8,14 @@
     --wittekst: #e6e3e3;
     --oker: #B58900;
     --placeholder: #E6E3E3;
-
-    /* Typografie */
     --font-primair: 'Montserrat', sans-serif;
-
-    /* Layout & Stijl */
     --max-breedte: 1800px;
     --radius: 8px;
     --transitie: 0.25s ease;
 }
 
 /* ------------------------------- Body ------------------------------- */
+/*
 body {
     margin: 0;
     min-height: 100vh;
@@ -27,6 +23,26 @@ body {
     flex-direction: column;
     font-family: var(--font-primair);
     background-color: var(--donkerblauwMin);
+    color: var(--wittekst);
+}
+*/
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-primair);
+    background-color: #051324;
+    background-image:
+        /* Grote, asymmetrische, vloeiende golven over het hele scherm in puur licht- en donkerblauw */
+        url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 1440 900' preserveAspectRatio='none'%3E%3Cpath fill='%230b2d52' d='M0,0 L1440,0 L1440,340 C1120,480 820,140 420,290 C210,370 80,260 0,220 Z'/%3E%3Cpath fill='%23175da7' fill-opacity='0.48' d='M0,260 C340,110 680,520 1120,310 C1280,235 1380,280 1440,320 L1440,900 L0,900 Z'/%3E%3Cpath fill='%2322b8cf' fill-opacity='0.22' d='M0,480 C380,640 760,260 1180,440 C1310,495 1390,460 1440,420 L1440,900 L0,900 Z'/%3E%3Cpath fill='%2304101f' fill-opacity='0.78' d='M0,640 C420,480 840,820 1440,560 L1440,900 L0,900 Z'/%3E%3Cpath fill='%2338d9f5' fill-opacity='0.14' d='M0,760 C480,880 960,640 1440,790 L1440,900 L0,900 Z'/%3E%3C/svg%3E"),
+        /* Zachte blauwe dieptegloed als basis */
+        linear-gradient(160deg, #040e1c 0%, #0d3b6e 50%, #06182e 100%);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     color: var(--wittekst);
 }
 
@@ -55,7 +71,6 @@ body {
     color: var(--lichtblauwMin);
 }
 
-/* Rechtergedeelte: navigatie rechts en logoblok links op één lijn */
 .header-rechts {
     display: flex;
     align-items: center;
@@ -73,7 +88,6 @@ body {
     gap: 28px;
 }
 
-/* Standaard stijl van de menulinks */
 .navigatiebalk a {
     color: var(--wittekst);
     text-decoration: none;
@@ -83,12 +97,10 @@ body {
     transition: var(--transitie);
 }
 
-/* Hover-effect */
 .navigatiebalk a:hover {
     color: var(--oker);
 }
 
-/* Actieve pagina onderlijnd met oker */
 .navigatiebalk a.actief {
     color: var(--oker);
     text-decoration: underline;
@@ -108,7 +120,6 @@ main {
     padding: 65px 5% 40px;
 }
 
-/* Kennismakingsblok bovenaan */
 .intro-blok {
     display: flex;
     align-items: center;
@@ -116,7 +127,6 @@ main {
     margin-bottom: 80px; 
 }
 
-/* Ronde foto zonder witte rand eromheen */
 .intro-foto {
     margin: 0;
     width: 500px;
@@ -136,7 +146,6 @@ main {
     display: block;
 }
 
-/* Tekstblok rechts van de foto in een iets lichtere kleur (--mediumblauw) */
 .intro-tekst {
     flex: 1;
     background-color: var(--mediumblauw);
@@ -160,8 +169,8 @@ main {
     font-size: 1rem;
 }
 
-/* Algemene actieknoppen (voor zowel startpagina als contactpagina) */
 .knop-actie {
+    border: 2px solid var(--oker); 
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -175,6 +184,8 @@ main {
     background-color: var(--lichtblauwMin);
     color: var(--donkerblauwMax);
     transition: var(--transitie);
+    cursor: pointer;
+    font-family: inherit;
 }
 
 .knop-actie:hover {
@@ -182,14 +193,12 @@ main {
     color: var(--donkerblauwMax);
 }
 
-/* Twee overzichtskaarten onderaan naast elkaar */
 .overzicht-grid {
     display: flex;
     flex-wrap: wrap;
     gap: 30px;
 }
 
-/* Beide actieknoppen startpagina */
 .intro-knoppen {
     display: flex;
     flex-wrap: wrap;
@@ -263,7 +272,6 @@ main {
     padding: 0 5% 18px;
 }
 
-/* Linkerkolom: logo en kernzin */
 .footer-merk img {
     height: 65px;
     width: auto;
@@ -277,7 +285,6 @@ main {
     color: var(--lichtblauwMin);
 }
 
-/* Groep aan de rechterzijde: Navigatie en Online profielen naast elkaar */
 .footer-rechts {
     display: flex;
     align-items: flex-start;
@@ -285,7 +292,6 @@ main {
     gap: 100px;
 }
 
-/* Navigatie- en profielkolommen */
 .footer-kolom h2 {
     margin: 0 0 10px 0;
     font-size: 1rem;
@@ -296,7 +302,6 @@ main {
     padding-bottom: 3px;
 }
 
-/* Links horizontaal naast elkaar */
 .footer-kolom ul {
     list-style: none;
     margin: 0;
@@ -317,7 +322,6 @@ main {
     color: var(--oker);
 }
 
-/* Onderste balk met copyright */
 .footer-onderkant {
     border-top: 1px solid var(--mediumblauw);
     padding: 14px 5% 0;
@@ -337,7 +341,6 @@ main {
     padding: 65px 5% 60px;
 }
 
-/* Bovenste donkere introblok */
 .contact-intro-blok {
     background-color: var(--donkerblauwMax);
     border: 1px solid var(--mediumblauw);
@@ -365,7 +368,6 @@ main {
     line-height: 1.7;
 }
 
-/* Onderste rij met twee actieblokken (1/3 links, 2/3 rechts) */
 .contact-acties {
     display: flex;
     flex-wrap: wrap;
@@ -373,7 +375,6 @@ main {
     align-items: stretch;
 }
 
-/* Linker actieblok: 1/3 breedte in lichter blauw (--mediumblauw) */
 .contact-linkedin-blok {
     flex: 1;
     min-width: 280px;
@@ -386,7 +387,6 @@ main {
     justify-content: flex-start;
 }
 
-/* Voorbeeldafbeelding van je LinkedIn-profiel (<figure>) */
 .linkedin-preview {
     margin: 15px 0;
     border-radius: var(--radius);
@@ -401,7 +401,6 @@ main {
     transition: var(--transitie);
 }
 
-/* Rechter actieblok: 2/3 breedte in lichter blauw (--mediumblauw) */
 .contact-formulier-blok {
     flex: 2;
     min-width: 320px;
@@ -411,7 +410,6 @@ main {
     padding: 35px 40px;
 }
 
-/* Knop met LinkedIn-logo onderaan het blok (<figure>) */
 .contact-knop-blok {
     margin: 0;
     margin-top: auto;
@@ -425,7 +423,6 @@ main {
     display: block;
 }
 
-/* Formulierindeling */
 .contact-formulier {
     display: flex;
     flex-direction: column;
@@ -469,12 +466,18 @@ main {
     border-color: var(--oker);
 }
 
-.knop-verzend {
-    border: none;
-    cursor: pointer;
-    align-self: flex-start;
-    font-family: var(--font-primair);
+.form-acties {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
     margin-top: 5px;
+}
+
+.knop-verzend,
+.knop-reset {
+    border: 2px solid var(--oker);
+    cursor: pointer;
+    font-family: var(--font-primair);
 }
 
 /* ------------------------------- Ervaring- & opleidingpagina ------------------------------- */
@@ -484,7 +487,6 @@ main {
     padding: 65px 5% 60px;
 }
 
-/* Groot donker blok rondom introductie én de 4 werkervaringen */
 .ervaring-hoofdblok {
     background-color: var(--donkerblauwMax);
     border: 1px solid var(--mediumblauw);
@@ -629,7 +631,6 @@ main {
     }
 }
 
-/* Onderste donkere blok: Merkervaring */
 .merkervaring-blok {
     background-color: var(--donkerblauwMax);
     border: 1px solid var(--mediumblauw);
@@ -653,7 +654,6 @@ main {
     line-height: 1.7;
 }
 
-/* Lijst met merk-badges gecentreerd */
 .merken-lijst {
     list-style: none;
     margin: 0;
@@ -675,13 +675,6 @@ main {
     transition: var(--transitie);
 }
 
-.merken-lijst li:hover {
-    border-color: var(--oker);
-    color: var(--oker);
-    transform: translateY(-2px);
-}
-
-/* Tweede donkere blok op opleiding.html: tekst links, sfeerfoto Campus Geel rechts */
 .campus-blok {
     background-color: var(--donkerblauwMax);
     border: 1px solid var(--mediumblauw);
@@ -751,7 +744,6 @@ main {
     padding: 65px 5% 50px;
 }
 
-/* Bovenste introblok */
 .hobby-intro {
     background-color: var(--donkerblauwMax);
     border: 1px solid var(--mediumblauw);
@@ -775,7 +767,6 @@ main {
     line-height: 1.7;
 }
 
-/* Gestapelde hobbyblokken */
 .hobby-blok {
     background-color: var(--mediumblauw);
     border: 1px solid var(--lichtblauwMax);
@@ -787,18 +778,15 @@ main {
     gap: 45px;
 }
 
-/* Wissel af met donkerblauwe blokken voor visuele rust */
 .hobby-blok:nth-of-type(odd) {
     background-color: var(--donkerblauwMax);
     border-color: var(--mediumblauw);
 }
 
-/* Wissel foto links/rechts om */
 .hobby-omgekeerd {
     flex-direction: row-reverse;
 }
 
-/* Foto met onderschrift (<figure>) */
 .hobby-foto {
     margin: 0;
     width: 380px;
@@ -823,7 +811,6 @@ main {
     text-align: center;
 }
 
-/* Tekstgedeelte per hobby */
 .hobby-tekst {
     flex: 1;
 }
@@ -857,7 +844,6 @@ main {
     color: var(--oker);
 }
 
-/* Mobiele weergave */
 @media (max-width: 900px) {
     .hobby-blok,
     .hobby-omgekeerd {
@@ -922,7 +908,6 @@ main {
     padding-bottom: 4px;
 }
 
-/* Zorgt voor horizontale scrollbalk direct onder de tabel zodra het scherm te smal is */
 .tabel-wrapper {
     display: block;
     width: 100%;
@@ -953,7 +938,6 @@ main {
     background-color: var(--oker);
 }
 
-/* Gebruik van ID (#hardskills-tabel) + klasse (.skills-tabel) voor de opdracht */
 #hardskills-tabel.skills-tabel {
     width: 100%;
     min-width: 720px;
@@ -994,7 +978,6 @@ main {
     background-color: rgba(23, 93, 167, 0.45);
 }
 
-/* Okergele sterrenbeoordeling */
 .sterren {
     color: var(--oker);
     font-size: 1.15rem;
@@ -1002,7 +985,6 @@ main {
     white-space: nowrap;
 }
 
-/* Softskills 2x2 kaarten */
 .softskills-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1058,6 +1040,7 @@ main {
     }
 }
 
+
 /* ------------------------------- CV-pagina ------------------------------- */
 .cvpagina {
     width: 100%;
@@ -1105,28 +1088,29 @@ main {
     padding-bottom: 4px;
 }
 
-/* Styling via ID (#cv_download_knop) voor de opdracht */
 #cv_download_knop {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    background-color: var(--mediumblauw);
-    color: var(--wittekst);
+    background-color: var(--lichtblauwMin);
+    color: var(--donkerblauwMax);
     text-decoration: none;
     font-weight: 700;
-    font-size: 1rem;
-    padding: 12px 22px;
+    font-size: 0.95rem;
+    padding: 0.6rem 1.5rem;
+    min-height: 2.75rem;
+    box-sizing: border-box;
     border-radius: var(--radius);
     border: 2px solid var(--oker);
-    transition: background-color 0.25s ease, color 0.25s ease;
+    transition: var(--transitie);
 }
 
 #cv_download_knop:hover {
     background-color: var(--oker);
-    color: var(--donkerblauwMin);
+    border-color: var(--oker);
+    color: var(--donkerblauwMax);
 }
 
-/* Twee CV-afbeeldingen naast elkaar */
 #cv_weergave .cv-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1144,11 +1128,53 @@ main {
     align-items: center;
 }
 
-.cv-pagina-kaart img {
+.cv-zone {
+    position: relative;
+    display: block;
+    width: 100%;
+    cursor: zoom-in;
+    overflow: hidden;
+    border-radius: 4px;
+    border: 2px solid transparent;
+    transition: border-color 0.25s ease;
+    box-sizing: border-box;
+}
+
+.cv-zone img {
     width: 100%;
     height: auto;
-    border-radius: 4px;
     display: block;
+    transition: transform 0.25s ease;
+}
+
+.cv-zone span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--donkerblauwMax);
+    color: var(--wittekst);
+    border: 2px solid var(--oker);
+    padding: 10px 18px;
+    border-radius: var(--radius);
+    font-size: 0.95rem;
+    font-weight: 700;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    white-space: nowrap;
+}
+
+.cv-zone:hover {
+    border-color: var(--oker);
+}
+
+.cv-zone:hover img {
+    transform: scale(1.02);
+    filter: brightness(0.75);
+}
+
+.cv-zone:hover span {
+    opacity: 1;
 }
 
 .cv-pagina-kaart figcaption {
@@ -1159,7 +1185,93 @@ main {
     text-align: center;
 }
 
-/* Op tablets en smartphones komen de 2 pagina's netjes onder elkaar */
+.cv-lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.cv-lightbox:target {
+    display: flex;
+}
+
+.cv-lightbox-achtergrond {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(4, 15, 28, 0.9);
+    cursor: zoom-out;
+}
+
+.cv-lightbox-inhoud {
+    position: relative;
+    z-index: 1001;
+    max-width: 1150px;
+    width: 95%;
+    background-color: var(--donkerblauwMax);
+    border: 2px solid var(--oker);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-sizing: border-box;
+}
+
+.cv-lightbox-sluit {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 8px 16px;
+    background-color: #22b8cf;
+    color: var(--donkerblauwMin);
+    border: 2px solid #22b8cf;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: var(--radius);
+    font-size: 0.95rem;
+    transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.cv-lightbox-sluit:hover {
+    background-color: var(--oker);
+    border-color: var(--oker);
+    color: var(--donkerblauwMin);
+}
+
+.cv-lightbox-scroll {
+    max-height: 80vh;
+    overflow-y: auto;
+    border-radius: 4px;
+    border: 1px solid var(--mediumblauw);
+    padding-right: 6px;
+}
+
+.cv-lightbox-scroll::-webkit-scrollbar {
+    width: 12px;
+}
+
+.cv-lightbox-scroll::-webkit-scrollbar-track {
+    background-color: #081e35;
+    border-left: 1px solid var(--mediumblauw);
+}
+
+.cv-lightbox-scroll::-webkit-scrollbar-thumb {
+    background-color: #22b8cf;
+    border-radius: 6px;
+    border: 2px solid #081e35;
+}
+
+.cv-lightbox-scroll::-webkit-scrollbar-thumb:hover {
+    background-color: var(--oker);
+}
+
+.cv-lightbox-scroll img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
 @media (max-width: 900px) {
     #cv_weergave .cv-grid {
         grid-template-columns: 1fr;

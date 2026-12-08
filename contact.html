@@ -4,41 +4,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO & Metadata -->
-    <title>Philippe Fonteyn | Ervaring</title>
+    <title>Philippe Fonteyn | Contact</title>
     <meta name="description" content="Portfolio van Philippe Fonteyn uit Herentals. Projecten en vaardigheden in systeem- en netwerkbeheer, programmeren en data-analyse.">
     <meta name="keywords" content="Philippe Fonteyn, systeembeheer, netwerkbeheer, programmeren, data-analyse, IT portfolio, Windows Server, SQL, Herentals, Kempen">
     <meta name="author" content="Philippe Fonteyn">
     <meta name="apple-mobile-web-app-title" content="Philippe Fonteyn">
-
-    <!-- Google Fonts Montserrat -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-    <!-- Favicon & App-iconen (in de map img/) -->
     <link rel="icon" type="image/png" href="img/favicon96x96.png" sizes="96x96">
     <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
     <link rel="shortcut icon" href="img/favicon.ico">
     <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
     <link rel="manifest" href="img/site.webmanifest">
-
-    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-
-
 <body>
-
-
 <header class="header-website">
     <div class="header-tekst">
         <h1>Philippe Fonteyn</h1>
         <p>Systeem &amp; Netwerk | Code | Analyse</p>
     </div>
-
     <div class="header-rechts">
         <nav class="navigatiebalk">
             <ul>
@@ -51,13 +38,10 @@
                 <li><a href="contact.html" class="actief">Contact</a></li>
             </ul>
         </nav>
-        
     </div>
 </header>
 
-
 <main class="contactpagina">
-    <!-- Bovenste donkere introblok over de volledige breedte -->
     <section class="contact-intro-blok">
         <h2>Contacteer mij</h2>
         <p>
@@ -75,44 +59,37 @@
             Neem gerust contact met me op via LinkedIn of laat gerust een bericht achter via het contactformulier.
         </p>
     </section>
-
-    <!-- Onderste rij: Via LinkedIn (1/3) en Via het formulier (2/3) naast elkaar -->
     <div class="contact-acties">
         <section class="contact-linkedin-blok">
             <h2>Via LinkedIn</h2>
-
             <figure class="linkedin-preview">
                 <img src="img/linkedin_philippe.png" alt="Voorbeeld van het LinkedIn-profiel van Philippe Fonteyn">
             </figure>
-            
             <p>
-            Je kan mij altijd een bericht of connectieverzoek sturen via LinkedIn. 
-            Klik op de onderstaande knop om naar mijn LinkedIn-profiel te navigeren.
+                Je kan mij altijd een bericht of connectieverzoek sturen via LinkedIn. 
+                Klik op de onderstaande knop om naar mijn LinkedIn-profiel te navigeren.
             </p>
-
             <figure class="contact-knop-blok">
                 <a href="https://www.linkedin.com/in/philippe-fonteyn-124026189" target="_blank" rel="noopener" class="knop-actie knop-linkedin">
                     <img src="img/linkedin_trans.png" alt="LinkedIn profiel van Philippe Fonteyn">
                 </a>
             </figure>
         </section>
-
         <section class="contact-formulier-blok">
             <h2>Via het contactformulier</h2>
-            <form action="https://tm-statweb.be" method="POST" class="contact-formulier">
+            <form action="https://tm-statweb.be/sendmail.php" method="post" target="_blank" class="contact-formulier">
+                <input type="hidden" name="studentemail" value="r0849269@student.thomasmore.be">
                 <div class="form-groep">
                     <label for="naam">Naam</label>
                     <input type="text" id="naam" name="naam" placeholder="Jouw voor- en achternaam" required>
                 </div>
-
                 <div class="form-groep">
                     <label for="email">E-mailadres</label>
                     <input type="email" id="email" name="email" placeholder="naam@voorbeeld.be" required>
                 </div>
-
                 <div class="form-groep">
-                    <label for="onderwerp">Onderwerp</label>
-                    <select id="onderwerp" name="onderwerp" required>
+                    <label for="subject">Onderwerp</label>
+                    <select id="subject" name="subject" required>
                         <option value="" disabled selected>-- Kies een onderwerp --</option>
                         <option value="Vacature">Vacature</option>                        
                         <option value="Kennismaking">Kennismaking</option>
@@ -122,27 +99,25 @@
                         <option value="Andere vraag">Andere vraag</option>
                     </select>
                 </div>
-
                 <div class="form-groep">
                     <label for="bericht">Bericht</label>
                     <textarea id="bericht" name="bericht" rows="6" placeholder="Typ hier jouw vraag of bericht..." required></textarea>
                 </div>
-
-                <button type="submit" class="knop-actie knop-verzend">Bericht versturen</button>
-
+                <div class="form-acties">
+                    <button type="submit" class="knop-actie knop-verzend">Bericht versturen</button>
+                    <button type="reset" class="knop-actie knop-reset">Velden wissen</button>
+                </div>
             </form>
         </section>
     </div>
 </main>
 
-
 <footer class="footer-website">
     <div class="footer-inhoud">
         <figure class="footer-merk">
             <img src="img/logo_pftxt_light.jpg" alt="Logo Philippe Fonteyn">
-            <p>Student Programmeren Werktraject aan Thomas More</p>
+            <figcaption>Student Programmeren Werktraject aan Thomas More</figcaption>
         </figure>
-
         <div class="footer-rechts">
             <div class="footer-kolom">
                 <h2>Navigatie</h2>
@@ -156,7 +131,6 @@
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </div>
-
             <div class="footer-kolom">
                 <h2>Online profielen</h2>
                 <ul>
@@ -166,15 +140,10 @@
             </div>
         </div>
     </div>
-
     <div class="footer-onderkant">
         <p>&copy; 2026 Philippe Fonteyn. Alle rechten voorbehouden.</p>
     </div>
 </footer>
-
-
 </body>
-
-
 
 </html>
