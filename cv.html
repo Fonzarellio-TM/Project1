@@ -51,8 +51,46 @@
     </div>
 </header>
 
-<main>
+<main class="cvpagina">
+    <!-- Bovenste introblok met downloadknop -->
+    <section class="cv-intro">
+        <h2>Curriculum Vitae</h2>
+        <p>
+            Hieronder kun je mijn volledige curriculum vitae direct bekijken of openen als PDF-bestand. 
+            Voor een uitgebreide toelichting per onderdeel verwijs ik je graag door naar mijn pagina's over 
+            <strong>ervaring</strong>, <strong>opleiding</strong> en <strong>competenties</strong>.
+        </p>
 
+        <!-- Downloadknop met PDF-icoon en een verplicht ID voor de opdracht -->
+        <div class="cv-actie">
+            <a id="cv_download_knop" href="docs/cv.pdf" target="_blank" rel="noopener">
+                <!-- Strak ingebouwd PDF-icoon (SVG, dus altijd haarscherp zonder extra bestand) -->
+                <svg xmlns="http://w3.org" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="12" y1="18" x2="12" y2="12"></line>
+                    <polyline points="9 15 12 18 15 15"></polyline>
+                </svg>
+                <span>Open volledige CV (PDF)</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Sectie met de 2 CV-pagina's naast elkaar (inclusief ID) -->
+    <section id="cv_weergave" class="cv-blok">
+        <h3>Voorvertoning CV (2 pagina's)</h3>
+        <div class="cv-grid">
+            <figure class="cv-pagina-kaart">
+                <img src="img/cv_pagina_1.png" alt="Curriculum Vitae pagina 1 - Profiel en werkervaring">
+                <figcaption>Pagina 1 – Profiel &amp; Werkervaring</figcaption>
+            </figure>
+
+            <figure class="cv-pagina-kaart">
+                <img src="img/cv_pagina_2.png" alt="Curriculum Vitae pagina 2 - Opleidingen en vaardigheden">
+                <figcaption>Pagina 2 – Opleidingen &amp; Vaardigheden</figcaption>
+            </figure>
+        </div>
+    </section>
 </main>
 
 <footer class="footer-website">
